@@ -828,17 +828,17 @@ Kokkos は設定時にアーキテクチャフラグの自動検出を試みま�
     * * ``Kokkos_ARCH_VEGA90A``
       * GFX90A
       * MI200 series
-      * (Kokkos 5.3で削除)
+      * (Kokkos 5.3で削除、代わりに ``Kokkos_ARCH_AMD_GFX90A`` を使用)
 
     * * ``Kokkos_ARCH_VEGA908``
       * GFX908
       * MI100
-      * (Kokkos 5.3で削除)
+      * (Kokkos 5.3で削除、代わりに ``Kokkos_ARCH_AMD_GFX908`` を使用)
 
     * * ``Kokkos_ARCH_VEGA906``
       * GFX906
       * MI50, MI60
-      * (Kokkos 5.3で削除)
+      * (Kokkos 5.3で削除、代わりに ``Kokkos_ARCH_AMD_GFX906`` を使用)
 
     * * ``Kokkos_ARCH_VEGA900``
       * GFX900
