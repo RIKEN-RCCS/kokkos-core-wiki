@@ -468,6 +468,16 @@ Kokkos は、特定の CPU アーキテクチャ向けに最適化するため�
       - GH200 @ CSCS ALPS
       - (since Kokkos 4.4.1)
 
+    * - ``Kokkos_ARCH_ARMV84_SVE``
+      - ARMv8.4-A+sve/A64
+      - Rhea1 @ JSC JUPITER
+      - (Kokkos 4.7 以降)
+
+    * - ``Kokkos_ARCH_ARMV84``
+      - ARMv8.4-A/A64
+      - Apple M1 CPU
+      - (Kokkos 4.7 以降)
+
     * - ``Kokkos_ARCH_A64FX``
       - ARMv8.2/A64
       - A64FX @ Fugaku

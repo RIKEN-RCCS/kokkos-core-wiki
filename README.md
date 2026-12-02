@@ -1,5 +1,16 @@
-# Kokkos　コア文書ウェブサイト
-Kokkos ドキュメンテーションレポジトリにようこそ。  これは、 https://kokkos.github.io/kokkos-core-wiki/.のソースです。
+# kokkos-core-documentation-website
+Kokkos コアドキュメンテーションレポジトリにようこそ。これは、 https://kokkos.org/kokkos-core-wiki/ のソースです。
+
+## ライセンス
+
+このドキュメントのコンテンツは、
+[Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0) の下で利用可能です。
+コードサンプル（コードブロックおよび例）は例外であり、Kokkos Core と同じライセンスである
+[Apache License v2.0 with LLVM Exceptions](https://github.com/kokkos/kokkos/blob/develop/LICENSE)
+の下で利用可能です。
+このレポジトリに貢献することにより、あなたの貢献はこれらのライセンスの下で行われることに同意したものとみなされます。
+Kokkos Core 自体も同じライセンスの下で配布されています。
+詳細については [`docs/source/license.rst`](docs/source/license.rst) を参照してください。
 
 ## ローカル環境で　HTML ページを作成するための要件
 
