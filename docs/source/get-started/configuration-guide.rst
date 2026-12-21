@@ -94,6 +94,14 @@
     * - ``Kokkos_ENABLE_OPENACC``
       - :red:`[Experimental]` アクセラレータデバイスへのオフロードのための OpenACC バックエンドを構築
 
+    * - ``Kokkos_ENABLE_NEXTSILICON``
+      - :red:`[Experimental]` NextSilicon バックエンドをビルドします（Kokkos 5.3 以降）。
+        NextSilicon のインストールによって提供される NextSilicon ツールチェインファイルを選択するには、
+        ``-DCMAKE_TOOLCHAIN_FILE=$NEXT_HOME/share/cmake/Modules/next-toolchain.cmake``
+        を使用します。 ``NEXT_HOME`` が設定されていない場合は、
+        ``NEXT_INSTALLATION_DIR/etc/profile.d/nextsilicon.sh`` を source するか、
+        パスを直接指定してください。現在の制限事項については :doc:`既知の問題 <../known-issues>` を参照してください。
+
 .. _keywords_enable_options:
 
 オプション
