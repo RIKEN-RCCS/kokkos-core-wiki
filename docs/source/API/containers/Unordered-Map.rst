@@ -31,6 +31,9 @@ Kokkos の無順序マップは、数万件の同時挿入を効率的に処理�
      .. versionchanged:: 4.7
            :cpp:any:`Value` は現在では、 :cpp:class:`View` である可能性があります。
 
+     .. versionchanged:: 5.4
+          :cpp:any:`Value` はそのサイズにアラインメントされていてはなりません。
+
    :tparam Device: デバイスとは、以下のパブリックな型定義または型エイリアスを持つクラスまたは構造体を指します : `execution_space`、 `memory_space`、および `device_type`
 
    .. rubric:: コンストラクタ
